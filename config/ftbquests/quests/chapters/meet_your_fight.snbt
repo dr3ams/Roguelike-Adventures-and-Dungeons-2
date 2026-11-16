@@ -3,9 +3,17 @@
 	group: "0FF98225FE921275"
 	order_index: 4
 	filename: "meet_your_fight"
-	title: "Meet Your Fight!"
-	icon: "meetyourfight:haunted_bell"
-	subtitle: ["The grind never stops"]
+	title: "The grind never stops... 2"
+	icon: {
+		id: "minecraft:grindstone"
+		Count: 1b
+		ForgeCaps: {
+			"dungeons_libraries:built_in_enchantments": {
+				BuiltInEnchantments: [ ]
+			}
+		}
+	}
+	subtitle: ["Don't worry this one's a lot more generous than the first R.A.D modpack"]
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
 	quests: [
@@ -294,11 +302,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "6485C274F25B611C"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "21B2CB2EFD44E679"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -315,6 +318,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "6AD6678C4316B301"
+					type: "xp"
+					xp: 90
 				}
 			]
 		}
@@ -337,11 +345,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "2EFB303F1092E74F"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "0F865CD58D1D9EAC"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -358,6 +361,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "3E72026C605CFC7E"
+					type: "xp"
+					xp: 90
 				}
 			]
 		}
@@ -386,11 +394,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "1D5957914C8F8DFE"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "30B516E473A3EECD"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -407,6 +410,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "5C361BC08B21DC7E"
+					type: "xp"
+					xp: 90
 				}
 			]
 		}
@@ -429,11 +437,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "18135C0CE3517572"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "4670B6A8528F1B10"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -450,6 +453,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "531BA5F3E38B04E3"
+					type: "xp"
+					xp: 90
 				}
 			]
 		}
@@ -472,11 +480,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "07860FC27826D32A"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "43814013DF13D2DD"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -493,6 +496,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "2AB67D35D9D42FA0"
+					type: "xp"
+					xp: 60
 				}
 			]
 		}
@@ -521,11 +529,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "7F6B9B7D46628FFF"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "30DF1294D8C959B0"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -542,6 +545,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "3DD4E8B8EB8294CC"
+					type: "xp"
+					xp: 60
 				}
 			]
 		}
@@ -564,11 +572,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "36D5361BD1C59ED9"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "576B9958828C84ED"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -585,6 +588,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "7F6BCF103C9CF6F0"
+					type: "xp"
+					xp: 60
 				}
 			]
 		}
@@ -606,11 +614,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "7F43A6D2C1EF4D30"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "64F13B068A8A27C0"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -627,6 +630,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "3D9B16966992EB40"
+					type: "xp"
+					xp: 60
 				}
 			]
 		}
@@ -649,11 +657,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "6A553F9EABC5D0F4"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "3257F3A5203CD32C"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -670,6 +673,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "3FCFF2ABB5E24CC1"
+					type: "xp"
+					xp: 75
 				}
 			]
 		}
@@ -692,11 +700,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "53E2137D5D3AD4B9"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "7219330DD0E6C6C5"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -713,6 +716,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "4DBEA5E8FD922B01"
+					type: "xp"
+					xp: 75
 				}
 			]
 		}
@@ -735,11 +743,6 @@
 					ftb_money: 20L
 				}
 				{
-					id: "43EBE3262772ED33"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-				{
 					id: "5797BAAD224C245E"
 					type: "choice"
 					table_id: 8545390299491237994L
@@ -757,12 +760,17 @@
 						}
 					}
 				}
+				{
+					id: "144F99EFFE5C6E36"
+					type: "xp"
+					xp: 75
+				}
 			]
 		}
 		{
 			x: -7.0d
 			y: 2.5d
-			subtitle: "Not as good as you think"
+			subtitle: "Stop glazing the Aether, you're just nostalgic"
 			description: ["Gives 5 seconds of levitation when eaten."]
 			dependencies: ["4FA4121CB7AE573E"]
 			id: "2C8425F45507BE14"
@@ -776,11 +784,6 @@
 					id: "425A9C17DDFDCD2A"
 					type: "ftbmoney:money"
 					ftb_money: 20L
-				}
-				{
-					id: "1A86F38545310C89"
-					type: "xp_levels"
-					xp_levels: 2
 				}
 				{
 					id: "06698B1D31384D89"
@@ -799,6 +802,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "67F4FDC7513819C4"
+					type: "xp"
+					xp: 75
 				}
 			]
 		}
@@ -866,9 +874,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "719832C8EB4EEB5F"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "1D5DFB8011037316"
+					type: "xp"
+					xp: 600
 				}
 			]
 		}
@@ -930,9 +938,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "134CAF3F781BD3E1"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "295C7C5207615A51"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -994,9 +1002,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "5EA8BA50E8F59F26"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "203AF12448950DE5"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -1058,9 +1066,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "115525E2E80ADC4C"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "6EAEDB8BBC24231C"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -1122,9 +1130,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "14213AFBA10C168C"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "4F0B03BBF99BCC40"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -1186,9 +1194,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "4A5FEED6775E5B23"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "3AE10576B58AA16B"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -1250,9 +1258,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "14579AF83CA2E03D"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "4BF20617E7957A77"
+					type: "xp"
+					xp: 100
 				}
 			]
 		}
@@ -1308,9 +1316,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "4DBFDB9BE9E64E61"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "53F171F5DCF7C799"
+					type: "xp"
+					xp: 500
 				}
 			]
 		}
@@ -1389,9 +1397,9 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "0D12B4DD7A734E92"
-					type: "xp_levels"
-					xp_levels: 5
+					id: "61E80FA3F25EFB01"
+					type: "xp"
+					xp: 500
 				}
 			]
 		}
@@ -1524,14 +1532,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "7D18EC556A8887C7"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "4BC1B5109670FE53"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "018416452C1828CD"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -1589,6 +1597,7 @@
 			icon: "minecraft:zombie_head"
 			x: -11.5d
 			y: 11.5d
+			subtitle: "No zombies on my yard!"
 			dependencies: ["36CB6AB1F16744C3"]
 			id: "42B5C52B1EB2CF21"
 			tasks: [{
@@ -1607,6 +1616,11 @@
 					id: "0F56FBC2B5391C50"
 					type: "ftbmoney:money"
 					ftb_money: 200L
+				}
+				{
+					id: "1E738924F54B42A6"
+					type: "xp"
+					xp: 1000
 				}
 			]
 		}
@@ -1674,14 +1688,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "4E21495BC15B3534"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "6BDBE5B354200CD7"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "54C6530849885F5E"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -1828,17 +1842,10 @@
 			]
 		}
 		{
-			icon: {
-				id: "minecraft:skeleton_skull"
-				Count: 1b
-				ForgeCaps: {
-					"dungeons_libraries:built_in_enchantments": {
-						BuiltInEnchantments: [ ]
-					}
-				}
-			}
+			icon: "minecraft:skeleton_skull"
 			x: -8.0d
 			y: 11.5d
+			subtitle: "There's a skele-ton of skele-puns I could put here, but they've all been overdone"
 			dependencies: ["02CA897446FE0C16"]
 			id: "7AA5044D18A2E23E"
 			tasks: [{
@@ -1857,6 +1864,11 @@
 					id: "4045429D23F64DB7"
 					type: "ftbmoney:money"
 					ftb_money: 200L
+				}
+				{
+					id: "70A45732A529EDA0"
+					type: "xp"
+					xp: 1000
 				}
 			]
 		}
@@ -1924,14 +1936,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "2485D22A50042E49"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "11019937A9B52FDD"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "50F3C47C850F270B"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -2030,14 +2042,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "027233AED185959D"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
 					id: "79F8025ABF87CC5C"
 					type: "ftbmoney:money"
 					ftb_money: 50L
+				}
+				{
+					id: "3DBD7B739169F066"
+					type: "xp"
+					xp: 400
 				}
 			]
 		}
@@ -2124,14 +2136,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "5324D8E1184A4234"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "64A9EBF85FB13853"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "21B2C8222B3EC639"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -2340,14 +2352,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "5918312B0D7D7B4B"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "2AE11763EB507879"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "7D6E4AABF1428C1F"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -2442,12 +2454,12 @@
 			y: 10.5d
 			subtitle: "No me goo-sta"
 			dependencies: ["5964A60436E9CAC5"]
-			id: "3ABE874AEB3190FD"
+			id: "3ABE874AEB3190FE"
 			tasks: [{
-				id: "2944EA85C53B17E8"
+				id: "2944EA85C53B17E9"
 				type: "kill"
 				entity: "minecraft:slime"
-				value: 1000L
+				value: 500L
 			}]
 			rewards: [
 				{
@@ -2490,7 +2502,7 @@
 				{
 					id: "38B18E34FBE08031"
 					type: "ftbmoney:money"
-					ftb_money: 100L
+					ftb_money: 150L
 				}
 				{
 					id: "735353843D9053DD"
@@ -2564,14 +2576,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "5B70AAF40B7A9A45"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "2B7EEDF967E74D1B"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "7867C084C245B47E"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -2633,14 +2645,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "188A66C9F1277412"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "63AAF6A5E9D577B7"
 					type: "ftbmoney:money"
 					ftb_money: 20L
+				}
+				{
+					id: "5F7F8F92E36B4166"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -2669,14 +2681,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "00936A70EF171C0A"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "2CE9E530127EC948"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "41DEFAFBC6AF66D3"
+					type: "xp"
+					xp: 225
 				}
 			]
 		}
@@ -2770,14 +2782,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "3E9259DEBCB493B7"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "2A8DDEA22A2294A4"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "62797866793A2B20"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -3020,14 +3032,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "5862F686A9F17791"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "17726AEC4B1CC22A"
 					type: "ftbmoney:money"
 					ftb_money: 20L
+				}
+				{
+					id: "4550C700AFA637ED"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -3057,14 +3069,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "190FFC8F9AA2DD3A"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "0EEFC1324735A3E9"
 					type: "ftbmoney:money"
 					ftb_money: 20L
+				}
+				{
+					id: "5901F96681C7C5A4"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -3095,14 +3107,14 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "49B2EA58A60B061E"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "6CFA6B4DCFA36EBB"
 					type: "ftbmoney:money"
 					ftb_money: 30L
+				}
+				{
+					id: "367ACAC77FD903BB"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -3200,6 +3212,11 @@
 					type: "ftbmoney:money"
 					ftb_money: 50L
 				}
+				{
+					id: "57594EA61A666740"
+					type: "xp"
+					xp: 150
+				}
 			]
 		}
 		{
@@ -3227,11 +3244,6 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "24D1555281A7FCEE"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "71D39A66C50A85F9"
 					type: "ftbmoney:money"
 					ftb_money: 20L
@@ -3249,6 +3261,11 @@
 						}
 					}
 					count: 3
+				}
+				{
+					id: "5F1573FE2D09498A"
+					type: "xp"
+					xp: 300
 				}
 			]
 		}
@@ -3282,11 +3299,6 @@
 					table_id: 768393147870328736L
 				}
 				{
-					id: "536B8F281F2D7360"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "6DB602B49826367B"
 					type: "ftbmoney:money"
 					ftb_money: 30L
@@ -3304,6 +3316,11 @@
 						}
 					}
 					count: 5
+				}
+				{
+					id: "3441FBB92436EBD5"
+					type: "xp"
+					xp: 500
 				}
 			]
 		}
@@ -3401,7 +3418,7 @@
 				}
 			}
 			x: -10.5d
-			y: 10.5d
+			y: 9.5d
 			id: "61CCF5EFBAC2D198"
 			tasks: [{
 				id: "6D7CFB65833A37C8"
@@ -3481,75 +3498,6 @@
 				}
 				{
 					id: "74B77681D35CC8C7"
-					type: "ftbmoney:money"
-					ftb_money: 50L
-				}
-			]
-		}
-		{
-			icon: "minecraft:skeleton_skull"
-			x: -8.0d
-			y: 12.5d
-			subtitle: "There's a skele-ton of skele-puns I could put here, but they've all been overdone"
-			dependencies: ["7AA5044D18A2E23E"]
-			id: "72ED70613E3B7E52"
-			tasks: [{
-				id: "2AE68A2DAD3B3FCC"
-				type: "kill"
-				entity: "minecraft:skeleton"
-				value: 1000L
-			}]
-			rewards: [
-				{
-					id: "0370E3D229A59F08"
-					type: "item"
-					item: {
-						id: "kubejs:gold_coin"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
-				}
-				{
-					id: "2D3BB11CE362BA4A"
-					type: "ftbmoney:money"
-					ftb_money: 50L
-				}
-			]
-		}
-		{
-			icon: "minecraft:zombie_head"
-			x: -11.5d
-			y: 12.5d
-			subtitle: "No zombies on my yard!"
-			description: [""]
-			dependencies: ["42B5C52B1EB2CF21"]
-			id: "733169FE486DB8DD"
-			tasks: [{
-				id: "445B449D3FA7F188"
-				type: "kill"
-				entity: "minecraft:zombie"
-				value: 1000L
-			}]
-			rewards: [
-				{
-					id: "05DF1D5A8C6EA5E4"
-					type: "item"
-					item: {
-						id: "kubejs:gold_coin"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
-				}
-				{
-					id: "71BBBF089ECBF3A4"
 					type: "ftbmoney:money"
 					ftb_money: 50L
 				}
@@ -3794,17 +3742,10 @@
 			]
 		}
 		{
-			icon: {
-				id: "minecraft:creeper_head"
-				Count: 1b
-				ForgeCaps: {
-					"dungeons_libraries:built_in_enchantments": {
-						BuiltInEnchantments: [ ]
-					}
-				}
-			}
+			icon: "minecraft:creeper_head"
 			x: -5.5d
 			y: 11.5d
+			subtitle: "No more creeping for you!"
 			dependencies: ["781AA84E08C4367A"]
 			id: "552084F86F88D15C"
 			tasks: [{
@@ -3831,6 +3772,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "65D2860F77CBFE95"
+					type: "xp"
+					xp: 1000
 				}
 			]
 		}
@@ -3872,6 +3818,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "58E7EF860F467B29"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -3948,6 +3899,11 @@
 						}
 					}
 				}
+				{
+					id: "57E932D283BCA4AD"
+					type: "xp"
+					xp: 333
+				}
 			]
 		}
 		{
@@ -3987,7 +3943,7 @@
 		{
 			icon: "spartanweaponry:husk_head"
 			x: -10.5d
-			y: 11.5d
+			y: 10.5d
 			subtitle: "Husky? That's not a dog that's a zombie!"
 			description: [""]
 			dependencies: ["61CCF5EFBAC2D198"]
@@ -4261,10 +4217,10 @@
 			optional: true
 			id: "234394677552B368"
 			tasks: [{
-				id: "791007DE26AFE145"
+				id: "791007DE26AFE146"
 				type: "kill"
 				entity: "minecraft:wandering_trader"
-				value: 10L
+				value: 5L
 			}]
 			rewards: [
 				{
@@ -4296,10 +4252,11 @@
 			optional: true
 			id: "0F58A03E48624EA5"
 			tasks: [{
-				id: "3081D7A3C8398AC1"
+				id: "3081D7A3C8398AC2"
 				type: "kill"
+				disable_toast: true
 				entity: "minecraft:wandering_trader"
-				value: 30L
+				value: 10L
 			}]
 			rewards: [
 				{
@@ -4324,7 +4281,7 @@
 					id: "2F2FDD238219EFFF"
 					type: "pmmo:xpreward"
 					auto: "invisible"
-					skill: "shadow"
+					skill: "dungeoneering"
 					amount: 300.0d
 					ignoreBonuses: false
 				}
@@ -4356,7 +4313,7 @@
 										-1935712224
 										-1448768662
 									]
-									Amount: 11.0d
+									Amount: 19.0d
 									Name: "Bonk"
 								}
 								{
@@ -4511,7 +4468,7 @@
 				{
 					id: "23CB584988852B7A"
 					type: "xp"
-					xp: 100
+					xp: 125
 				}
 				{
 					id: "5D5F100FE489C1E3"
@@ -4654,40 +4611,6 @@
 			]
 		}
 		{
-			icon: "minecraft:creeper_head"
-			x: -5.5d
-			y: 12.5d
-			subtitle: "No more creeping for you!"
-			dependencies: ["552084F86F88D15C"]
-			id: "3CF6376C2F15744D"
-			tasks: [{
-				id: "013A697F588F3CD4"
-				type: "kill"
-				entity: "minecraft:creeper"
-				value: 1000L
-			}]
-			rewards: [
-				{
-					id: "60E4B44B234C1258"
-					type: "ftbmoney:money"
-					ftb_money: 250L
-				}
-				{
-					id: "3498443ED1F82FB9"
-					type: "item"
-					item: {
-						id: "kubejs:gold_coin"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
-				}
-			]
-		}
-		{
 			icon: {
 				id: "spartanweaponry:enderman_head"
 				Count: 1b
@@ -4744,14 +4667,14 @@
 					table_id: 8545390299491237994L
 				}
 				{
-					id: "7BFFABC1F04B191E"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-				{
 					id: "268E3A5997205D07"
 					type: "ftbmoney:money"
 					ftb_money: 25L
+				}
+				{
+					id: "7FBE06D2661D26DB"
+					type: "xp"
+					xp: 200
 				}
 			]
 		}
@@ -4782,14 +4705,14 @@
 					table_id: 8545390299491237994L
 				}
 				{
-					id: "7D7BC37F07600B81"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
 					id: "79585ED1161C746D"
 					type: "ftbmoney:money"
 					ftb_money: 45L
+				}
+				{
+					id: "511C87E6538617F0"
+					type: "xp"
+					xp: 400
 				}
 			]
 		}
@@ -4861,7 +4784,7 @@
 				{
 					id: "4D0AA9EF0DE9AFA8"
 					type: "xp"
-					xp: 150
+					xp: 600
 				}
 				{
 					id: "5664B625A15EEADF"
@@ -5025,7 +4948,7 @@
 				{
 					id: "388E850A22DBCB25"
 					type: "xp"
-					xp: 250
+					xp: 300
 				}
 				{
 					id: "1070CAA6DADCF804"
@@ -5054,19 +4977,11 @@
 				{
 					id: "04AAD0460AB5AFCA"
 					type: "pmmo:xpreward"
-					title: "Dungeoneering XP"
-					icon: {
-						id: "kubejs:chest2"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
+					title: "150 Karma XP"
+					icon: "kubejs:chest2"
 					skill: "dungeoneering"
-					amount: 100.0d
-					ignoreBonuses: false
+					amount: 150.0d
+					ignoreBonuses: true
 				}
 			]
 		}
@@ -5077,10 +4992,10 @@
 			dependencies: ["636C994CC9BDE02A"]
 			id: "58C1C68226071763"
 			tasks: [{
-				id: "4B19FD7770FDC807"
+				id: "4B19FD7770FDC808"
 				type: "questsadditions:break"
 				block: "quark:monster_box"
-				value: 25L
+				value: 10L
 				checkItem: false
 			}]
 			rewards: [
@@ -5130,14 +5045,14 @@
 		{
 			x: 2.5d
 			y: -0.5d
-			description: ["50 more boxes."]
+			description: ["20 more boxes."]
 			dependencies: ["58C1C68226071763"]
 			id: "7CA0166C29898F7A"
 			tasks: [{
-				id: "10D71FBED6C96A34"
+				id: "10D71FBED6C96A35"
 				type: "questsadditions:break"
 				block: "quark:monster_box"
-				value: 50L
+				value: 20L
 				checkItem: false
 			}]
 			rewards: [
@@ -5178,19 +5093,11 @@
 				{
 					id: "2383888442AA197C"
 					type: "pmmo:xpreward"
-					title: "Dungeoneering XP"
-					icon: {
-						id: "kubejs:chest2"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
+					title: "150 Karma XP"
+					icon: "kubejs:chest2"
 					skill: "dungeoneering"
-					amount: 100.0d
-					ignoreBonuses: false
+					amount: 150.0d
+					ignoreBonuses: true
 				}
 			]
 		}
@@ -5201,7 +5108,7 @@
 			dependencies: ["3AEDA39629AAEB5D"]
 			id: "5A3FA8B6A53D834D"
 			tasks: [{
-				id: "5DA228070189B1B1"
+				id: "5DA228070189B1B2"
 				type: "questsadditions:break"
 				title: "Break 100 Spawners"
 				block: "minecraft:spawner"
@@ -5217,7 +5124,7 @@
 				{
 					id: "63DF3BB1E662ED2A"
 					type: "xp"
-					xp: 600
+					xp: 620
 				}
 				{
 					id: "31ED6F442C598E4B"
@@ -5274,10 +5181,10 @@
 			dependencies: ["7CA0166C29898F7A"]
 			id: "7FC5E3377BF8195C"
 			tasks: [{
-				id: "72B4F1BE542409E1"
+				id: "72B4F1BE542409E2"
 				type: "questsadditions:break"
 				block: "quark:monster_box"
-				value: 100L
+				value: 50L
 				checkItem: false
 			}]
 			rewards: [
@@ -5351,7 +5258,7 @@
 			dependencies: ["5A3FA8B6A53D834D"]
 			id: "40FF66BE65AF171D"
 			tasks: [{
-				id: "0BA38C8135DBD376"
+				id: "0BA38C8135DBD377"
 				type: "questsadditions:break"
 				title: "Spawner Smasher"
 				block: "minecraft:spawner"
@@ -5367,7 +5274,16 @@
 				{
 					id: "2FFAD71E1DBE55D9"
 					type: "xp"
-					xp: 2000
+					icon: {
+						id: "minecraft:experience_bottle"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					xp: 3333
 				}
 				{
 					id: "35CB99F7BA276C78"
@@ -5405,11 +5321,11 @@
 				{
 					id: "75A20CDEB1600DA9"
 					type: "pmmo:xpreward"
-					title: "1337 Dungeoneering XP"
+					title: "1337 Karma XP"
 					icon: "kubejs:chest2"
 					skill: "dungeoneering"
 					amount: 1337.0d
-					ignoreBonuses: false
+					ignoreBonuses: true
 				}
 			]
 		}
@@ -5417,7 +5333,7 @@
 			x: 4.5d
 			y: -0.5d
 			shape: "square"
-			subtitle: "Break 300 Monster Box"
+			subtitle: "Break 100 Monster Box"
 			description: [
 				"When there's a lot of mobs in your neighborhood,"
 				"who you going to call?"
@@ -5429,7 +5345,7 @@
 				type: "questsadditions:break"
 				title: "Box Buster"
 				block: "quark:monster_box"
-				value: 300L
+				value: 100L
 				checkItem: false
 			}]
 			rewards: [
@@ -5441,7 +5357,16 @@
 				{
 					id: "4EA6AF700E2BC93E"
 					type: "xp"
-					xp: 2222
+					icon: {
+						id: "minecraft:experience_bottle"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					xp: 3333
 				}
 				{
 					id: "2B48AAEC3AC68023"
@@ -5479,11 +5404,11 @@
 				{
 					id: "0D1976BBC5B3A26E"
 					type: "pmmo:xpreward"
-					title: "1337 Dungeoneering XP"
+					title: "1337 Karma XP"
 					icon: "kubejs:chest2"
 					skill: "dungeoneering"
 					amount: 1337.0d
-					ignoreBonuses: false
+					ignoreBonuses: true
 				}
 			]
 		}
@@ -5959,6 +5884,11 @@
 						}
 					}
 				}
+				{
+					id: "679E6D6E84C8CA5E"
+					type: "xp"
+					xp: 500
+				}
 			]
 		}
 		{
@@ -6040,7 +5970,7 @@
 				{
 					id: "4EA070CE6DF0E07B"
 					type: "xp"
-					xp: 600
+					xp: 700
 				}
 				{
 					id: "1EFC617FBAC60918"
@@ -6236,25 +6166,63 @@
 				stat: "minecraft:deaths"
 				value: 1
 			}]
-			rewards: [{
-				id: "39DF78AEE9021402"
-				type: "item"
-				item: {
-					id: "minecraft:enchanted_book"
-					Count: 1b
-					tag: {
-						StoredEnchantments: [{
-							lvl: 1s
-							id: "tombstone:soulbound"
-						}]
-					}
-					ForgeCaps: {
-						"dungeons_libraries:built_in_enchantments": {
-							BuiltInEnchantments: [ ]
+			rewards: [
+				{
+					id: "39DF78AEE9021402"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{
+								lvl: 1s
+								id: "tombstone:soulbound"
+							}]
+						}
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
 						}
 					}
 				}
-			}]
+				{
+					id: "78746FF10018AD54"
+					type: "pmmo:xpreward"
+					title: "100 Endurance XP (Auto-Claimed)"
+					icon: {
+						id: "kubejs:armour"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					auto: "enabled"
+					skill: "endurance"
+					amount: 100.0d
+					ignoreBonuses: true
+				}
+				{
+					id: "1CAEFB3668287028"
+					type: "pmmo:xpreward"
+					title: "100 Combat XP (Auto-Claimed)"
+					icon: {
+						id: "kubejs:bleed"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					auto: "enabled"
+					skill: "combat"
+					amount: 100.0d
+					ignoreBonuses: true
+				}
+			]
 		}
 		{
 			title: "Persistent"
@@ -6289,22 +6257,60 @@
 				stat: "minecraft:deaths"
 				value: 3
 			}]
-			rewards: [{
-				id: "1265883F928AF143"
-				type: "item"
-				item: {
-					id: "roughtweaks:bandage"
-					Count: 1b
-					tag: {
-						Damage: 0
-					}
-					ForgeCaps: {
-						"dungeons_libraries:built_in_enchantments": {
-							BuiltInEnchantments: [ ]
+			rewards: [
+				{
+					id: "1265883F928AF143"
+					type: "item"
+					item: {
+						id: "roughtweaks:bandage"
+						Count: 1b
+						tag: {
+							Damage: 0
+						}
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
 						}
 					}
 				}
-			}]
+				{
+					id: "7543303111A83D9F"
+					type: "pmmo:xpreward"
+					title: "200 Endurance XP (Auto-Claimed)"
+					icon: {
+						id: "kubejs:armour"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					auto: "enabled"
+					skill: "endurance"
+					amount: 200.0d
+					ignoreBonuses: true
+				}
+				{
+					id: "2477318E05CC31E0"
+					type: "pmmo:xpreward"
+					title: "200 Combat XP (Auto-Claimed)"
+					icon: {
+						id: "kubejs:bleed"
+						Count: 1b
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+					}
+					auto: "enabled"
+					skill: "combat"
+					amount: 200.0d
+					ignoreBonuses: true
+				}
+			]
 		}
 		{
 			title: "Nine Lives"
@@ -6344,24 +6350,34 @@
 				stat: "minecraft:deaths"
 				value: 9
 			}]
-			rewards: [{
-				id: "6CEF71962E835BFD"
-				type: "pmmo:xpreward"
-				title: "100 Endurance XP"
-				icon: {
-					id: "kubejs:armour"
-					Count: 1b
-					ForgeCaps: {
-						"dungeons_libraries:built_in_enchantments": {
-							BuiltInEnchantments: [ ]
+			rewards: [
+				{
+					id: "6CEF71962E835BFD"
+					type: "pmmo:xpreward"
+					title: "400 Endurance XP (Auto-Claimed)"
+					icon: "kubejs:armour"
+					auto: "enabled"
+					skill: "endurance"
+					amount: 400.0d
+					ignoreBonuses: true
+				}
+				{
+					id: "007547ED96B63E97"
+					type: "item"
+					item: {
+						id: "xpbook:xp_tome"
+						Count: 1b
+						tag: {
+							xp: 1500
+						}
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
 						}
 					}
 				}
-				auto: "invisible"
-				skill: "endurance"
-				amount: 100.0d
-				ignoreBonuses: true
-			}]
+			]
 		}
 		{
 			title: "Determined"
@@ -6416,19 +6432,11 @@
 				{
 					id: "011AF1E0529FD8FF"
 					type: "pmmo:xpreward"
-					title: "200 Endurance XP"
-					icon: {
-						id: "kubejs:armour"
-						Count: 1b
-						ForgeCaps: {
-							"dungeons_libraries:built_in_enchantments": {
-								BuiltInEnchantments: [ ]
-							}
-						}
-					}
-					auto: "invisible"
+					title: "800 Endurance XP (Auto-Claimed)"
+					icon: "kubejs:armour"
+					auto: "enabled"
 					skill: "endurance"
-					amount: 200.0d
+					amount: 800.0d
 					ignoreBonuses: true
 				}
 			]
@@ -6496,9 +6504,18 @@
 				{
 					id: "5AD1B2E76C2035BE"
 					type: "pmmo:xpreward"
-					title: "300 Endurance XP"
-					icon: {
-						id: "kubejs:armour"
+					title: "1600 Endurance XP (Auto-Claimed)"
+					icon: "kubejs:armour"
+					auto: "enabled"
+					skill: "endurance"
+					amount: 1600.0d
+					ignoreBonuses: true
+				}
+				{
+					id: "0E650E526FFACD46"
+					type: "item"
+					item: {
+						id: "upgradednetherite_items:netherite_totem"
 						Count: 1b
 						ForgeCaps: {
 							"dungeons_libraries:built_in_enchantments": {
@@ -6506,10 +6523,6 @@
 							}
 						}
 					}
-					auto: "invisible"
-					skill: "endurance"
-					amount: 300.0d
-					ignoreBonuses: true
 				}
 			]
 		}
@@ -6597,7 +6610,7 @@
 		}
 		{
 			x: -10.5d
-			y: 12.5d
+			y: 11.5d
 			dependencies: ["14C32922D8142F37"]
 			id: "2E78E459227B7B2B"
 			tasks: [{
@@ -6633,6 +6646,11 @@
 							}
 						}
 					}
+				}
+				{
+					id: "797CECEDABCBAAB0"
+					type: "xp"
+					xp: 888
 				}
 			]
 		}
@@ -6729,7 +6747,7 @@
 							}
 						}
 					}
-					count: 3
+					count: 10
 				}
 				{
 					id: "7CF513774BFCE5BB"
@@ -6739,11 +6757,17 @@
 				{
 					id: "7E9D7C2603728A36"
 					type: "ftbmoney:money"
-					ftb_money: 100L
+					ftb_money: 300L
+				}
+				{
+					id: "22705FF5F4DBC3E8"
+					type: "xp"
+					xp: 10000
 				}
 			]
 		}
 		{
+			title: "Hoarder"
 			x: 11.0d
 			y: 12.5d
 			subtitle: "Hey, that's mine!"
@@ -6751,13 +6775,26 @@
 				"Spawns in raids, and steals loot off of the floor, while running away from the player."
 				""
 				"Drops stolen goods when defeated."
+				""
+				"&7This is an observe quest because for some reason the quest won't trigger as a kill quest."
 			]
 			id: "058CC8A857713836"
 			tasks: [{
-				id: "3ED593F67F89BEC0"
-				type: "kill"
-				entity: "illagers_plus:hoarder"
-				value: 1L
+				id: "2820819CB8BD47AE"
+				type: "observation"
+				title: "Observe a Hoarder"
+				icon: {
+					id: "illagers_plus:hoarder_egg"
+					Count: 1b
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
+						}
+					}
+				}
+				timer: 0L
+				observe_type: 5
+				to_observe: "illagers_plus:hoarder"
 			}]
 			rewards: [
 				{
