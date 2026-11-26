@@ -1,0 +1,833 @@
+{
+	id: "5B82E808B2EBCA8D"
+	group: ""
+	order_index: 5
+	filename: "lore_codex"
+	title: "Lore Codex"
+	icon: {
+		id: "kubejs:book_04g"
+		Count: 1b
+		ForgeCaps: {
+			"dungeons_libraries:built_in_enchantments": {
+				BuiltInEnchantments: [ ]
+			}
+		}
+	}
+	subtitle: ["ERA II: The Great Hunt"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	images: [{
+		x: 0.0d
+		y: 0.0d
+		width: 17.0d
+		height: 16.0d
+		rotation: 0.0d
+		image: "citadel:textures/gui/book/book_pages.png"
+		hover: [ ]
+		click: ""
+		dev: false
+		corner: false
+	}]
+	quests: [
+		{
+			title: "&bThe Fey and The First Source&r"
+			icon: "ars_nouveau:dominion_wand"
+			x: 1.5d
+			y: -5.0d
+			shape: "octagon"
+			subtitle: "&7&oTorn margin note, found in an abandoned study&r"
+			description: [
+				"&7&o\"The old wands finally went dry last winter. Not a spark left in them, and the Flux scars in the hills have gone cold.\"&r"
+				""
+				"In their place, scholars have begun drawing &bSource&r from the living earth. For a few quiet seasons, creatures of the &bFeywild&r even crossed into our forests: curious, bright, and half-wild."
+				""
+				"They are already pulling back. The smoke from the new Illager foundries does not agree with them."
+				""
+				"&8- Unattributed Scholar's Journal&r"
+			]
+			dependencies: ["0DDCA8596165F660"]
+			hide_text_until_complete: true
+			id: "3727D1F7291A3FD7"
+			tasks: [{
+				id: "2BC03E4F1781E623"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "2800B9DE46B9CF12"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bRifts on a Leash&r"
+			icon: {
+				id: "dimdungeons:item_portal_key"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 3.0d
+			y: -2.0d
+			subtitle: "&7&oGuild Notice - Dimensional Contracting&r"
+			description: [
+				"&7&o\"In our grandfathers' day, a door to Limbo could open in your cellar and swallow the cow. Now you buy a key and walk in on a Tuesday.\"&r"
+				""
+				"Arcane contractors have finally tamed the wild tears of the old age, binding them into structured &bDimensional Dungeons&r and buildable &bGateways&r."
+				""
+				"Rifts are no longer an omen. They are a business."
+				""
+				"&8- Royal Cartographer's Field Ledger&r"
+			]
+			dependencies: ["49D31A8380AFA032"]
+			hide_text_until_complete: true
+			id: "37C8858ECCA52CB2"
+			tasks: [{
+				id: "6626CD80A42AAC3F"
+				type: "checkmark"
+				title: "Rifts on a Leash"
+			}]
+			rewards: [{
+				id: "351364BBED629436"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bGrounded by Dragons&r"
+			icon: "smallships:envi_cherry_dhow"
+			x: 3.0d
+			y: -5.0d
+			shape: "octagon"
+			subtitle: "&7&oHarbor Master's Log, Saltcrag Pier&r"
+			description: [
+				"&7&o\"Nobody builds timber airships anymore. Put a balloon above the treeline and either a dragon roasts it or an Illager ballista pins it to the clouds.\"&r"
+				""
+				"The old sky-fleets are splinters. Explorers who want to keep their skin stick to &bSmall Ships&r along the coast and &bParagliders&r off the cliffs—fast, quiet, and cheap to replace."
+				""
+				"&8- Harbor Master's Ledger&r"
+			]
+			dependencies: ["1E51B8E76910275C"]
+			hide_text_until_complete: true
+			id: "17C0F52447FCC021"
+			tasks: [{
+				id: "2B6709212E84BFF4"
+				type: "checkmark"
+				title: "Grounded by Dragons"
+			}]
+			rewards: [{
+				id: "786073C7EE6F58DD"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Leaking Vitality&r"
+			icon: {
+				id: "ftbquests:custom_icon"
+				Count: 1b
+				tag: {
+					Icon: "champions:textures/gui/staricon.png"
+				}
+			}
+			x: 4.5d
+			y: -2.0d
+			shape: "pentagon"
+			subtitle: "&7&oField Medic's Scrap, stained with soot&r"
+			description: [
+				"&7&o\"Something is off with the wildlife. Half the beasts we cut down now are tougher, meaner... Champions, the mercenaries call them and when they drop, they spill glowing orbs of raw life.\"&r"
+				""
+				"Wounds still knit on their own, mostly, though a man who lives on bread alone tires twice as fast as he used to. The healers say the world is sweating out its own vitality. Nobody likes what that implies."
+				""
+				"&8- Mercenary Camp Notes&r"
+			]
+			hide_text_until_complete: true
+			id: "624E5D647A60D54A"
+			tasks: [{
+				id: "794A5D7F9C182308"
+				type: "checkmark"
+				title: "The Leaking Vitality"
+			}]
+			rewards: [{
+				id: "490A1EAAE7416947"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Plague of Rats&r"
+			x: 4.5d
+			y: -5.0d
+			shape: "octagon"
+			subtitle: "&7&oScout Report, Upper Valley&r"
+			description: [
+				"&7&o\"Three surface hamlets empty since autumn. Not burned, just abandoned. We found the tunnel hatch under the well.\"&r"
+				""
+				"Between dragonfire from above and Illager banners on the road, whole communities have dug beneath the hills into &bStoneholm&r. They pay &bGuard Villagers&r and hired &bCompanions&r to watch the gates."
+				""
+				"Up here, the empty roofs belong to the &bRats&r."
+				""
+				"&8- Pathfinder's Field Note&r"
+			]
+			hide_text_until_complete: true
+			id: "07608DD599C24DE2"
+			tasks: [{
+				id: "0CC0C2A56D1521F9"
+				type: "structure"
+				structure: "stoneholm:underground_village"
+			}]
+			rewards: [{
+				id: "7D32D289E80F4963"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bMythic Leaks&r"
+			x: 6.0d
+			y: -5.0d
+			shape: "octagon"
+			subtitle: "&7&oBestiary Margin Sketch, blood-smudged&r"
+			description: [
+				"&7&o\"Swore I was losing my mind when a bull-headed giant charged out of the oak woods. Then the scouts brought back a Gorgon's scale.\"&r"
+				""
+				"Minotaurs, Cyclopes, and stranger beasts have begun wandering the wilds. Old maps mention a sunlit realm called &bIcaria&r from the First Age, though nobody has seen its gate in decades."
+				""
+				"Whatever borders kept those creatures home are wearing thin."
+				""
+				"&8- Hunter's Bounty Log&r"
+			]
+			hide_text_until_complete: true
+			id: "7E6D598AB9B8F303"
+			tasks: [{
+				id: "4D05BE8DE0900B38"
+				type: "kill"
+				entity: "greekfantasy:minotaur"
+				value: 1L
+			}]
+			rewards: [{
+				id: "2DE0EBD94142E284"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Roads and The League&r"
+			icon: {
+				id: "supplementaries:bomb"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 1.5d
+			y: -3.5d
+			shape: "octagon"
+			subtitle: "&7&oCrumpled pamphlet nailed to a signpost&r"
+			description: [
+				"&7&o\"The Red Merchants still walk the roads with heavy packs and gunpowder bombs, same honest goods, same honest price. Then the blue-cloaked traders showed up with carpeted llamas and ruined everything.\"&r"
+				""
+				"They call themselves the &6Traveling Salesman League&r. Cowards who drink invisibility potions at sundown yet somehow they always know what gear you broke last week. Stop filling out their road surveys."
+				""
+				"&8- Unsigned Red Guild Warning&r"
+			]
+			hide_text_until_complete: true
+			id: "77638B5E93FEB807"
+			tasks: [{
+				id: "156B2A32A8FE6AEF"
+				type: "checkmark"
+				title: "The Roads and The League"
+			}]
+			rewards: [{
+				id: "1B33D50EAA5338B0"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Dreaming&r"
+			icon: {
+				id: "good_nights_sleep:lolipop"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 6.0d
+			y: -2.0d
+			shape: "octagon"
+			subtitle: "&7&oConfiscated Apothecary Note&r"
+			description: [
+				"&7&o\"When the sieges won't stop, people will pay anything for one quiet night.\"&r"
+				""
+				"Word spread of strange beds that carry a sleeper into a bright, painless refuge called the &bGood Dream&r. Dozens tried it. A few came back smiling."
+				""
+				"The rest woke up screaming, with soot under their nails and nightmares following them through the door."
+				""
+				"&8- Village Healer's Record&r"
+			]
+			dependencies: ["337E0BFFABCBEFA1"]
+			hide_text_until_complete: true
+			id: "69FE111AEBDDD287"
+			tasks: [{
+				id: "2DD64B497EB6A723"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "66FA081326CA0577"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Sealing of the Aether&r"
+			x: 3.0d
+			y: -3.5d
+			shape: "octagon"
+			subtitle: "&7&oChalk note beside a dead glowstone frame&r"
+			description: [
+				"&7&o\"Water spilled straight through the frame and soaked my boots. Tried three buckets. It's dead.\"&r"
+				""
+				"Old records say the &bValkyries&r serve the law of Arkenzus. Long ago, one human outlaw raided their temples and slew the Sun Spirit, and they swore his blood. In the First Age, thousands of delvers did the same."
+				""
+				"The Valkyries judged all of us lawless and let the sky portals die."
+				""
+				"&8- Royal Cartographer's Archive&r"
+			]
+			hide_text_until_complete: true
+			id: "6202808A7132F3AC"
+			tasks: [{
+				id: "48C5C92B6FE96230"
+				type: "item"
+				item: {
+					id: "minecraft:glowstone"
+					Count: 1b
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
+						}
+					}
+				}
+			}]
+			rewards: [{
+				id: "1D88873A90E3B661"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Disposable Worlds&r"
+			icon: {
+				id: "mining_dimension:teleporter"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 4.5d
+			y: -3.5d
+			shape: "octagon"
+			subtitle: "&7&oFrantic scrawl on a surveyor's map&r"
+			description: [
+				"&7&o\"Whole worlds opened just to strip them down to bedrock for iron and coal. 'Empty pockets,' the guilds call them. 'Disposable.'\"&r"
+				""
+				"Nobody stops to ask what punching holes into throwaway worlds does to the walls holding ours together. Every tunnel has a weight. Something is going to give."
+				""
+				"&8- Margin Note, The Scholar&r"
+			]
+			dependencies: ["04FF5402D01E6D93"]
+			hide_text_until_complete: true
+			id: "3460A6B3D2DDE59C"
+			tasks: [{
+				id: "484FB013CDD25C17"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "48B38EF626608939"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bBlue Skies&r"
+			icon: {
+				id: "blue_skies:blue_journal"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 6.0d
+			y: -3.5d
+			shape: "octagon"
+			subtitle: "&7&oGatekeeper's Trading Post Ledger&r"
+			description: [
+				"&7&o\"Met a quiet stranger in a snowy cabin who traded me a blue journal and a lighter that burns cold. Said my iron sword wouldn't cut butter where I was going.\"&r"
+				""
+				"He wasn't lying. Overworld steel dulls uselessly in &bEverbright&r and &bEverdawn&r. Delvers have to mine native &bCharoite&r, &bDiopside&r, and &bHorizonite&r just to stand a chance against the Summoner, the Alchemist, the Starlit Crusher, and the Arachnarch."
+				""
+				"&8- Expedition Log #19&r"
+			]
+			dependencies: [
+				"72F9931405BEFE11"
+				"26A94FF0B70C2076"
+			]
+			hide_text_until_complete: true
+			id: "3D1DB5FFE40AFB7E"
+			tasks: [{
+				id: "06F99001D63D3ADB"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "4E0AA131790ED2C5"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Undergarden and The Hive&r"
+			icon: {
+				id: "undergarden:twistytwig"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 1.5d
+			y: 0.0d
+			subtitle: "&7&oDeep-Delver's Waxed Note&r"
+			description: [
+				"&7&o\"Crack the bedrock deep enough and you fall into a sunless garden where stone-skinned natives barter Cloggrum and Utherium while holding back a tide of Rotspawn from somewhere worse.\"&r"
+				""
+				"Strangely, the same delvers who brave the &bUndergarden&r also slip through wild beehives into the &bBumblezone&r,trading honey under the watchful eye of the Queen Bee. The world's borders are leaking from top to bottom."
+				""
+				"&8- Royal Cartographer's Field Ledger&r"
+			]
+			dependencies: [
+				"29BF84A63E82A63C"
+				"17777CD49B8B6F41"
+			]
+			hide_text_until_complete: true
+			id: "6ECC6865585990D3"
+			tasks: [{
+				id: "1C27BE2338551C18"
+				type: "checkmark"
+				title: "The Undergarden and The Bumblezone"
+			}]
+			rewards: [{
+				id: "13FB3DF6E8CF75CA"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Twilight Stalemate&r"
+			icon: {
+				id: "twilightforest:maze_map"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 3.0d
+			y: 0.0d
+			subtitle: "&7&oMercenary Contract, marked 'UNPAID'&r"
+			description: [
+				"&7&o\"Killed the Hydra in spring. Went back in autumn and its heads were roaring over the same hill. The Lich, the Naga, the Ur-Ghast... none of them stay dead.\"&r"
+				""
+				"The &bTwilight Forest&r refuses to stay conquered. Its lords return as fast as mercenaries cut them down, and the Final Plateau still sits empty and mocking above the canopy."
+				""
+				"&8- Mercenary Guild Postings&r"
+			]
+			dependencies: ["1753F7DDF2ADEFFB"]
+			hide_text_until_complete: true
+			id: "78FE2A6357357A29"
+			tasks: [{
+				id: "0BD5CAB863E281FC"
+				type: "checkmark"
+				title: "The Twilight Stalemate"
+			}]
+			rewards: [{
+				id: "05203237C0407091"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bBlood Moons and The Blooming Void&r"
+			icon: {
+				id: "endergetic:poismoss_path"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: 1.5d
+			y: -2.0d
+			shape: "octagon"
+			subtitle: "&7&oAstronomer's Torn Chart&r"
+			description: [
+				"&7&o\"The moon bled crimson three times this season, driving every beast in the valley into a frenzy. Yet when our scouts stepped into the End, they found glowing forests and alien blossoms.\"&r"
+				""
+				"Whatever is rattling the Overworld's skies has not yet withered &bThe End&r. Its outer islands still bloom with strange life: a quiet, bright pocket suspended above the void."
+				""
+				"&8- Observatory Notes&r"
+			]
+			dependencies: [
+				"72F9931405BEFE11"
+				"26A94FF0B70C2076"
+				"3D208B95463DFD24"
+			]
+			hide_text_until_complete: true
+			id: "683E2C14569EDDB1"
+			tasks: [{
+				id: "54CFE8DC98C1A73C"
+				type: "checkmark"
+				title: "Blood Moons & The Blooming Void"
+			}]
+			rewards: [{
+				id: "548349D0F86268A2"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Illager Empire&r"
+			icon: {
+				id: "ftbquests:custom_icon"
+				Count: 1b
+				tag: {
+					Icon: "majruszs_difficulty:textures/item/pillager_treasure_bag.png"
+				}
+			}
+			x: 6.0d
+			y: 0.0d
+			shape: "octagon"
+			subtitle: "&7&oIntercepted Dispatch, scorched at the edges&r"
+			description: [
+				"&7&o\"They aren't bandits in wooden towers anymore. They have galleys on the water, bastilles on the ridges, and siege crews marching north with dragon-bone harpoons.\"&r"
+				""
+				"The Illagers have struck quiet bargains: subterranean alloys from &bGoblin Traders&r, Nether gold and bastion schematics from the &bPiglins&r. They call it &6The Great Hunt&r."
+				""
+				"Every season, fewer dragons cross the sun. The hunters celebrate. The scholars have stopped sleeping."
+				""
+				"&8- Frontier Scout Dispatch&r"
+			]
+			dependencies: [
+				"6B835736FC7C4119"
+				"2D8C58A0B2073AC4"
+				"3B931FE5DA0EC3CE"
+				"33989824AAD0FF70"
+				"38EBBDF1BDDEC872"
+				"549662EBA4A27054"
+				"058CC8A857713836"
+				"66E4D05FE4EB1B37"
+				"6D160C596B6D789D"
+				"3E4FABF49DF8A4A0"
+			]
+			hide_text_until_complete: true
+			id: "49EF62FA9EA3C140"
+			tasks: [{
+				id: "414DD73DFF713447"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "37711C60CAF5A431"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bNotes from the First Age&r"
+			icon: {
+				id: "dimdungeons:block_portal_keyhole"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -5.0d
+			y: -5.0d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Age of Wild Rifts&r"
+			description: [
+				"&7&o\"Our grandfathers lived in a louder world. Wounds closed by sundown, dwarven Embers hummed beneath the bedrock, and wild dragons owned the clouds.\"&r"
+				""
+				"Back then, the walls between worlds were paper-thin. &bDimensional Doors&r tore open uninvited in fields and basements, watched by unblinking &bMonoliths&r out of the grey abyss of &bLimbo&r."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "257AA174D141696E"
+			tasks: [{
+				id: "3DF61FE9E248EAE1"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "504D3C56D55F8804"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe First Fleets The Night War&r"
+			icon: {
+				id: "twilightforest:fiery_blood"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -2.0d
+			y: -5.0d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Old Travel Logs&r"
+			description: [
+				"&7&o\"They used to cross whole oceans in timber airships, or blink across continents by Waystone before breakfast.\"&r"
+				""
+				"Older town ledgers also whisper of a shadow war fought after dark between &bVampires&r and &bHunters&r. By the time the first age ended, both orders had bled each other into myth."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "69975C7EA32D511B"
+			tasks: [{
+				id: "7346398E44632896"
+				type: "checkmark"
+				title: "The First Fleets & The Night War"
+			}]
+			rewards: [{
+				id: "78F6BF4D76F43627"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Endless Sands&r"
+			icon: {
+				id: "atum:relic_dirty_idol"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -5.0d
+			y: -2.5d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy — Desert Expedition&r"
+			description: [
+				"&7&o\"A flat sea of limestone and war-torn tombs, where every Pharaoh wears the blessing of an old desert god.\"&r"
+				""
+				"First-age delvers marched into &bAtum&r for the relics of Ptah and Nebu. Unlike so many other old gates, the sandstone portal still answers and the tombs are still hungry."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "142E4CA57E71C43A"
+			tasks: [{
+				id: "3F7C413692FA8077"
+				type: "checkmark"
+				title: "The Endless Sands"
+			}]
+			rewards: [{
+				id: "267A899D7864CC7D"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Flux&r"
+			icon: {
+				id: "gateways:gate_pearl"
+				Count: 1b
+				tag: {
+					gateway: "gateways:enderman_gate_large"
+				}
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -3.5d
+			y: -5.0d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Ruined Tower Ledger&r"
+			description: [
+				"&7&o\"Before Source, mages worked with Thaumaturgy, spell-wands, and druidic Roots. They thought the sky could take anything they threw at it.\"&r"
+				""
+				"Reckless Thaumaturges tore &bFlux Rifts&r open across the continent, bleeding purple taint into the soil and weakening the borders that kept a dozen realms in reach."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "2D7E57893BDA424F"
+			tasks: [{
+				id: "65E1FE8B3F0FFF0D"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "0DBCF7916A077041"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Closing of The Betweenlands&r"
+			icon: {
+				id: "mowziesmobs:earth_talisman"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -3.5d
+			y: -2.5d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Swamp Parish Record&r"
+			description: [
+				"&7&o\"A sorcerer opened a Nether rift inside a quiet pocket realm, hoping to shape darkness into life. It turned his people into Wights and him into the Prime Wight.\"&r"
+				""
+				"Overworld Druids went in to heal the rot, lost their minds, and left behind an unfinished &bTalisman&r. Delvers kept completing it and staggering home sick with &bDecay&r until the villages finally smashed the tuning altars."
+				""
+				"No portal has opened since."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "1A8AF153D31D5049"
+			tasks: [{
+				id: "68AC98E9A926E00F"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "378333A7D3D85F02"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Collateral Severing&r"
+			icon: {
+				id: "losttrinkets:broken_totem"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -2.0d
+			y: -2.5d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Lost Atlas Index&r"
+			description: [
+				"&7&o\"Five entries crossed out in the same ink, all in the span of three winters.\"&r"
+				""
+				"&bThe Beneath&r, &bCavern II&r, &bTropicraft&r, the perpetual dusk of &bThe Midnight&r, and the insect wilds of &bThe Erebus&r all went dark together. Nobody ever proved whether the Flux Rifts or the Betweenlands collapse severed them."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "52AFC143F67C82F9"
+			tasks: [{
+				id: "3FBD7823E4CD70CB"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "7B8977D83EAF1F33"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Open Skies&r"
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -4.5d
+			y: 0.0d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy; Sky-Delver's Brag&r"
+			description: [
+				"&7&o\"Back then, any fool with a glowstone frame and a bucket of water could walk straight into eternal daylight.\"&r"
+				""
+				"First-age adventurers plundered the &bAether&r without a second thought, shattering the Slider, challenging the Valkyrie Queen, and slaying the Sun Spirit over and over for sport."
+				""
+				"We are paying for their greed now."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "1CB37204F6DF70A2"
+			tasks: [{
+				id: "26E20B7B24879345"
+				type: "checkmark"
+			}]
+			rewards: [{
+				id: "3E0AACC0690901E6"
+				type: "xp"
+				xp: 1
+			}]
+		}
+		{
+			title: "&bThe Illager Spark&r"
+			icon: {
+				id: "spartanweaponry:illager_head"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			x: -2.5d
+			y: 0.0d
+			shape: "hexagon"
+			subtitle: "&7&oArchive Copy: Watchman's Note&r"
+			description: [
+				"&7&o\"We laughed at them in the First Age. Scattered grey-skinned bandits in crooked wooden watchtowers.\"&r"
+				""
+				"While delvers chased glory in distant realms, the Pillagers raided quiet farms and scavenged every discarded dragon scale and dwarven Ember shard left in the dirt."
+				""
+				"Nobody watched them until it was too late."
+				""
+				"&8- Copied from Era I Chronicles&r"
+			]
+			id: "06B5C7EC94CDEB47"
+			tasks: [{
+				id: "173F3BFA8CAEB5C2"
+				type: "checkmark"
+				title: "The Illager Spark"
+			}]
+			rewards: [{
+				id: "5030BCE6699ACB61"
+				type: "xp"
+				xp: 1
+			}]
+		}
+	]
+}
