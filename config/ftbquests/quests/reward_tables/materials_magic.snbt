@@ -6,8 +6,6 @@
 	hide_tooltip: true
 	use_title: true
 	rewards: [
-		{ item: "eidolon:arcane_gold_ingot" }
-		{ item: "eidolon:arcane_gold_nugget", count: 3 }
 		{
 			item: {
 				id: "ars_nouveau:runic_chalk"
@@ -18,10 +16,30 @@
 			}
 		}
 		{ item: "ars_nouveau:blank_glyph", count: 5 }
-		{ item: "eidolon:pewter_blend" }
-		{ item: "eidolon:pewter_ingot" }
-		{ item: "eidolon:sulfur" }
-		{ item: "eidolon:soul_shard" }
+		{
+			item: {
+				id: "betterendforge:crystalline_sulphur"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			count: 3
+		}
+		{
+			item: {
+				id: "quark:soul_bead"
+				Count: 1b
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [ ]
+					}
+				}
+			}
+			count: 3
+		}
 		{
 			item: {
 				id: "minecraft:enchanted_book"
@@ -129,17 +147,13 @@
 		{ item: "ars_nouveau:mana_berry" }
 		{ item: "randomite:randomite_ore" }
 		{ item: "ars_nouveau:arcane_ore" }
-		{ item: "eidolon:shadow_gem" }
-		{ item: "eidolon:ender_calx" }
-		{ item: "eidolon:lesser_soul_gem" }
-		{ item: "eidolon:enchanted_ash" }
 		{ item: "enigmaticlegacy:mending_mixture" }
 		{ item: "enigmaticlegacy:ender_rod" }
 		{ item: "iceandfire:manuscript" }
 		{ item: "betterendforge:crystal_shards" }
 		{ item: "pickletweaks:emerald_apple" }
 		{ item: "betterendforge:eternal_crystal" }
-		{ item: "mysticalworld:young_pearl" }
+		{ item: "mysticalworld:young_pearl", count: 9 }
 		{ item: "mysticalworld:carapace" }
 		{ item: "iceandfire:amythest_gem" }
 		{ item: "iceandfire:sapphire_gem" }

@@ -18,7 +18,6 @@
 			weight: 40
 		}
 		{ item: "minecraft:gold_ingot", weight: 20 }
-		{ item: "eidolon:pewter_ingot", weight: 10 }
 		{ item: "twilightforest:ironwood_ingot", weight: 40 }
 		{
 			item: {
@@ -89,17 +88,6 @@
 				}
 			}
 			weight: 2
-		}
-		{
-			item: {
-				id: "eidolon:pewter_ingot"
-				Count: 1b
-				ForgeCaps: {
-					"dungeons_libraries:built_in_enchantments": {
-						BuiltInEnchantments: [ ]
-					}
-				}
-			}
 		}
 		{
 			item: {

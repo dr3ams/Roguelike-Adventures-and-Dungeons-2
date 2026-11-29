@@ -819,7 +819,7 @@
 		}
 		{
 			item: {
-				id: "eidolon:top_hat"
+				id: "dungeons_gear:battle_robes_helmet"
 				Count: 1b
 				tag: {
 					Unbreakable: 1b
@@ -833,7 +833,7 @@
 						Count: 1b
 					}
 					display: {
-						Name: "[{\"text\":\"Unusual \",\"color\":\"dark_purple\",\"italic\":\"false\"},{\"translate\":\"item.eidolon.top_hat\"}]"
+						Name: "[{\"text\":\"Unusual \",\"color\":\"dark_purple\",\"italic\":\"false\"},{\"translate\":\"item.dungeons_gear.battle_robes_helmet\"}]"
 					}
 					Damage: 0
 				}
@@ -843,7 +843,7 @@
 							data: [
 								{
 									lvl: 10s
-									id: "ars_nouveau:mana_boost"
+									id: "dungeons_gear:soul_focus"
 								}
 								{
 									lvl: 1s
@@ -1033,6 +1033,73 @@
 				}
 			}
 			weight: 2
+		}
+		{
+			item: {
+				id: "dungeons_mobs:netherplate_helmet"
+				Count: 1b
+				tag: {
+					Unbreakable: 1b
+					"quark:RuneAttached": 1b
+					Enchantments: [{
+						lvl: 1
+						id: "apotheosis:infusion"
+					}]
+					"quark:RuneColor": {
+						id: "quark:magenta_rune"
+						Count: 1b
+					}
+					display: {
+						Name: "[{\"text\":\"Unusual \",\"color\":\"dark_purple\",\"italic\":\"false\"},{\"translate\":\"item.dungeons_mobs.netherplate_helmet\"}]"
+					}
+					Damage: 0
+				}
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [{
+							data: [
+								{
+									lvl: 10s
+									id: "dungeons_gear:fire_focus"
+								}
+								{
+									lvl: 1s
+									id: "tombstone:soulbound"
+								}
+							]
+							source: "dungeons_libraries:gear_config"
+						}]
+					}
+				}
+			}
+			weight: 2
+		}
+		{
+			item: {
+				id: "dungeons_mobs:cracked_netherite_piglin_helmet"
+				Count: 1b
+				tag: {
+					Affixes: {
+						"apotheosis:shield_damage": 1.0d
+					}
+					Damage: 0
+					display: {
+						Name: "[{\"text\":\"Strange \",\"color\":\"gold\",\"italic\":\"false\"},{\"translate\":\"item.dungeons_mobs.cracked_netherite_piglin_helmet\"}]"
+					}
+				}
+				ForgeCaps: {
+					"dungeons_libraries:built_in_enchantments": {
+						BuiltInEnchantments: [{
+							data: [{
+								lvl: 1s
+								id: "minecraft:blast_protection"
+							}]
+							source: "dungeons_libraries:gear_config"
+						}]
+					}
+				}
+			}
+			weight: 12
 		}
 	]
 	loot_crate: {
